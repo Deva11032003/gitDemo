@@ -1,0 +1,28 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.main img{
+    width: 300px;
+    margin-left: 50px;
+    margin-top: 100px;
+    border: 10px solid;
+    box-shadow:10px ;
+    
+}
+h1{
+    color: rgb(70, 33, 7);
+    padding: 10px;
+    text-shadow: 10px;
+}
+.main{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 20px;
+  
+    
+   
+
+}
